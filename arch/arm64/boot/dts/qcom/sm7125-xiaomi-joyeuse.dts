@@ -14,3 +14,12 @@
 	/* required for bootloader to select correct board */
 	qcom,board-id = <0x50022 1>;
 };
+
+&panel {
+	compatible = "huaxing,ft8756";
+};
+
+&touchscreen {
+	compatible = "focaltech,ft8756-spi";
+	firmware-name = "focaltech_ts_fw_huaxing.bin";
+};
